@@ -1,0 +1,4 @@
+<!doctype html><meta charset="utf-8"><title>새싹어린이집 UT</title><body><script>
+const P=[["const s=Math.min(window.innerWidth/1920, window.innerHeight/1075, 1);\n    stage.style.transform=`scale(${s})`;\n    stage.style.left=Math.max(0,(window.innerWidth-1920*s)/2)+'px';\n    stage.style.top=Math.max(0,(window.innerHeight-1075*s)/2)+'px';", "const s=window.innerWidth/1920;\n    stage.style.transform=`scale(${s})`;\n    stage.style.left='0px'; stage.style.top='0px';\n    stage.style.height=Math.max(640, window.innerHeight/s)+'px';"]];
+fetch("./%ED%86%B5%ED%95%A9_UT_%ED%94%BC%EA%B7%B8%EB%A7%88%EB%B9%84%EC%9C%A8.html",{cache:"no-store"}).then(r=>r.text()).then(t=>{for(const[a,b]of P)t=t.split(a).join(b);document.open();document.write(t);document.close();});
+</script></body>
